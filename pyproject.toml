@@ -1,0 +1,30 @@
+[project]
+name = "theme-writer-app"
+version = "0.0.0"
+description = "Streamlit tool for writing Nature-style abstracts."
+requires-python = ">=3.9"
+
+dependencies = [
+  "streamlit>=1.33",
+  "openai>=1.14",
+  "anthropic>=0.25",
+  "langchain>=0.1",
+  "langchain-openai>=0.1",
+  "langchain-anthropic>=0.1",
+  "langchain-google-genai>=1.0",
+]
+
+[project.optional-dependencies]
+azure = [
+  "azure-ai-ml>=1.0",
+  "azure-core>=1.29",
+  "azure-identity>=1.15",
+]
+
+[build-system]
+requires = ["setuptools>=61"]   # uv/pip がビルド系を探すための最低限
+build-backend = "setuptools.build_meta"
+
+[tool.uv]
+# 「これはアプリであって配布物ではない」宣言
+package = false

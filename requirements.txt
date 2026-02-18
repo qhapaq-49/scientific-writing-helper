@@ -1,0 +1,13 @@
+# ─── core ───────────────────────────────────────────
+streamlit>=1.33
+openai>=1.14         # ChatOpenAI が内部で利用
+anthropic>=0.25
+langchain>=0.1
+langchain-openai>=0.1
+langchain-anthropic>=0.1
+langchain-google-genai>=1.0  # Google Gemini サポート
+
+# ─── optional: Azure OpenAI ─────────────────────────
+azure-ai-ml>=1.0
+azure-core>=1.29
+azure-identity>=1.15
